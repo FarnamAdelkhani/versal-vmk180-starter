@@ -1,6 +1,6 @@
 # Versal VMK180 Starter
 
-**Baseline Technologies** · 1.0.0-rc.1 · [Apache 2.0](LICENSE)
+**Farnam Adelkhani** · 1.0.0-rc.1 · [Apache 2.0](LICENSE)
 
 Windows build scripts for the AMD Versal VMK180. The base design exports a fixed hardware platform and runs a standalone application on Cortex-A72 core 0. A separate PL design drives the green DS6 user LED at approximately 1 Hz.
 

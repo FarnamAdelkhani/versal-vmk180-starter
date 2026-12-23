@@ -1,3 +1,4 @@
+// Baseline Technologies - Versal VMK180 Starter
 module blink #(parameter integer HALF_PERIOD = 50_000_000) (
     input wire clk,
     output reg led = 1'b0
