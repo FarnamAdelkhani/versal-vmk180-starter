@@ -1,0 +1,7 @@
+{
+  "release": "2026.2",
+  "product": "Vitis",
+  "windows": "FPGAs_AdaptiveSoCs_Unified_SDI_2026.2_1109_1430_Win64.exe",
+  "device": "xcvm1802",
+  "driver": "^Install Cable Drivers( \\(.*\\))?$"
+}
